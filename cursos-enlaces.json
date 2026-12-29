@@ -1,8 +1,8 @@
 [  {
     "nombre": "CR7 MEJOR",
     "descripcion": "Cristiano Ronaldo of Al Nassr celebrates after scoring his team's fifth goal during the Saudi Pro League",
-    "gratis": false,
-    "es_gratis": false,
+    "gratis": true,
+    "es_gratis": true,
     "precio": "100 Bs",
     "link": "https://www.youtube.com/watch?v=XyLEqc0iAuo",
     "imagen": "https://media.gettyimages.com/id/2302059987/es/foto/riyadh-saudi-arabia-cristiano-ronaldo-of-al-nassr-celebrates-after-scoring-his-teams-fifth.webp?s=2048x2048&w=gi&k=20&c=U9I3yx1TDBnV7OoHSpU0nK_BEv2q-N02pB_p2i8H8s8=",
