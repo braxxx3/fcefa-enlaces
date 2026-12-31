@@ -4,15 +4,6 @@
 
   "enlaces": [
     {
-      "nombre": "XUPER TV",
-      "url": "https://drive.google.com/file/d/1RwRi-YwZrhfc6wlkYguFcaDNJbAEhLzp/view?usp=sharing",
-      "font_size": 24,
-      "altura": 70,
-      "color_fondo": "#1976D2",
-      "color_texto": "#FFFFFF",
-      "imagen_url": "https://res.cloudinary.com/dbcgcuhbx/image/upload/v1767459469/ludo-game-icon_y2n4xp.png"
-    },
-    {
       "nombre": "EPSON PRINT",
       "url": "https://drive.google.com/file/d/1dEeuJM_ULzXfbEgVB4NUyMvk3Bs8hgqQ/view?usp=sharing",
       "font_size": 24,
@@ -20,15 +11,6 @@
       "color_fondo": "#1976D2",
       "color_texto": "#FFFFFF",
       "imagen_url": "https://res.cloudinary.com/dbcgcuhbx/image/upload/v1767459469/perplexity-ai-icon_r8m3kl.png"
-    },
-    {
-      "nombre": "Watermark Maker (Premium)",
-      "url": "https://drive.google.com/file/d/1gQ6O0_9SJB93BsbPQX6Yp87vTw94WUOE/view?usp=sharing",
-      "font_size": 24,
-      "altura": 70,
-      "color_fondo": "#1976D2",
-      "color_texto": "#FFFFFF",
-      "imagen_url": "https://res.cloudinary.com/dbcgcuhbx/image/upload/v1767459469/watermark-app-icon_t5z9qr.png"
     },
     {
       "nombre": "NIAGARA LAUCHER PREMIUN",
